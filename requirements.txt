@@ -1,0 +1,134 @@
+# AI Judge Code Reviewer - Dependencies
+
+# Core Framework
+streamlit>=1.28.0
+streamlit-option-menu>=0.3.6
+
+# AI and Language Processing
+groq>=0.4.1
+langchain>=0.1.0
+langchain-community>=0.0.10
+openai>=1.3.0
+
+# Data Processing and Analysis
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.17.0
+scipy>=1.11.0
+
+# HTTP Requests and API Communication
+requests>=2.31.0
+httpx>=0.25.0
+urllib3>=2.0.0
+
+# Environment and Configuration
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Code Analysis and Parsing
+ast-tools>=0.1.0
+jedi>=0.19.0
+parso>=0.8.0
+
+# File Handling and Utilities
+pathlib2>=2.3.0
+click>=8.1.0
+rich>=13.0.0
+
+# Security and Cryptography
+cryptography>=41.0.0
+
+# Testing and Development
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.5.0
+
+# Documentation
+sphinx>=7.1.0
+sphinx-rtd-theme>=1.3.0
+
+# Optional: Enhanced Features
+# For advanced code analysis
+radon>=6.0.0
+bandit>=1.7.0
+safety>=2.3.0
+
+# For Git integration (future feature)
+GitPython>=3.1.0
+
+# For database integration (future feature)
+sqlalchemy>=2.0.0
+sqlite3  # Built-in with Python
+
+# For async processing (future feature)
+asyncio  # Built-in with Python
+aiohttp>=3.8.0
+
+# For caching (future feature)
+redis>=4.6.0
+cachetools>=5.3.0
+
+# For logging and monitoring
+loguru>=0.7.0
+structlog>=23.1.0
+
+# For configuration management
+pyyaml>=6.0.0
+toml>=0.10.0
+
+# For web scraping (future feature)
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# For image processing (if needed for UI)
+pillow>=10.0.0
+
+# For data validation
+marshmallow>=3.20.0
+jsonschema>=4.19.0
+
+# For concurrent processing
+concurrent-futures>=3.1.0  # Built-in with Python
+threading  # Built-in with Python
+
+# For system information
+psutil>=5.9.0
+
+# For JSON handling (enhanced)
+# ujson>=5.8.0  # Optional enhancement
+
+# For CSV handling (if needed)
+csv  # Built-in with Python
+
+# For regular expressions (enhanced)
+regex>=2023.0.0
+
+# For time handling
+python-dateutil>=2.8.0
+
+# For URL handling
+validators>=0.22.0
+
+# For memory profiling (development)
+memory-profiler>=0.61.0
+
+# For code formatting
+autopep8>=2.0.0
+isort>=5.12.0
+
+# For type checking
+types-requests>=2.31.0
+types-python-dateutil>=2.8.0
+
+# Platform-specific dependencies (optional)
+# Windows
+pywin32>=306; sys_platform == "win32"
+
+# macOS
+pyobjc>=9.0; sys_platform == "darwin"
+
+# Linux
+# No specific dependencies for Linux
